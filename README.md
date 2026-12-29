@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة ruamel_yaml للغة APL
 
 YAML مع حفظ التعليقات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ruamel.yaml`.
